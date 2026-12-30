@@ -4,7 +4,7 @@ Independent research project, submitted to SARSEF in Spring 2026.
 
 Won Second Place Grand Award, AVNET High School Innovator Award, Law and Policy
 
-Abstract + Presentation Link: https://virtualfair.sarsef.org/2026/ino-yolo-a-lightweight-real-time-deep-learning-model-for-drowning-detection-on-low-cost-edge-devices/
+Presentation Slides: [Presentation.pdf](https://github.com/user-attachments/files/37028787/Presentation.pdf)
 
 
 Drowning Detection Deep-Learning Model using YOLO26 & with customized model architecture (BiFPN + LGCBlock). Inspired by YOLO11-LiB (Zhang et al. (2025)). 
